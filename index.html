@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Sanket Shinde — Computer Science Engineer & Java Developer. Portfolio showcasing projects, experience, patents and skills." />
+  <meta name="keywords"
+    content="Sanket Shinde, Java Developer, Spring Boot, Portfolio, Computer Science Engineer, Pune" />
+  <meta name="author" content="Sanket Shinde" />
+  <title>Sanket Shinde — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ─── SKIP LINK ─── -->
+  <a class="skip-link" href="#about">Skip to main content</a>
+
+  <!-- ─── CURSOR ─── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ─── LOADER ─── -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">SS</span>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── NAVBAR ─── -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">Sanket<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#patents" class="nav-link">Patents</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="mailto:sanketbalasoshinde@gmail.com" class="btn-hire">Hire Me</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="line">Hi, I'm</span>
+        <span class="line name-gradient">Sanket Shinde</span>
+      </h1>
+      <p class="hero-role reveal">
+        <span class="role-text" id="roleText"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-desc reveal">
+        Computer Science Engineer passionate about building intelligent systems,
+        scalable backends, and immersive digital experiences.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn-primary" id="viewWorkBtn">
+          View My Work
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn-outline">Let's Talk</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <div class="stat-num-wrap">
+            <span class="stat-num" data-target="4">0</span>
+          </div>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-num-wrap">
+            <span class="stat-num" data-target="1">0</span>
+          </div>
+          <span class="stat-label">Patent Filed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-num-wrap">
+            <span class="stat-num" data-target="8">0</span><span class="stat-suffix">.64</span>
+          </div>
+          <span class="stat-label">CGPA</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-tag reveal">About Me</div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-card-wrap">
+            <div class="about-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-inner">
+                <span>SS</span>
+              </div>
+            </div>
+            <div class="about-badges-float">
+              <div class="float-badge badge-java">☕ Java</div>
+              <div class="float-badge badge-ai">🤖 AI</div>
+              <div class="float-badge badge-aws">☁️ AWS</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h2 class="section-title">Crafting the future,<br /><span class="accent">one line at a time.</span></h2>
+          <p>
+            I'm a Computer Science Engineering graduate from G.H. Raisoni University with a strong foundation in backend
+            development, artificial intelligence, and immersive technologies. My work spans from building intelligent
+            interview platforms to designing AI-powered virtual assistants in the Metaverse.
+          </p>
+          <p>
+            With hands-on experience at <strong>Extensile Pvt Ltd.</strong> as a Java Developer Intern, I've worked on
+            real-world scalable systems using Spring Boot, Java, and SQL. I thrive at the intersection of innovation and
+            engineering.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Wagholi, Pune, Maharashtra</span>
+            </div>
+            <div class="info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+              </svg>
+              <span>+91-9146393025</span>
+            </div>
+            <div class="info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>sanketbalasoshinde@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+              </svg>
+              <span>github.com/sanketshinde2</span>
+            </div>
+          </div>
+          <div class="about-links">
+            <a href="https://linkedin.com/in/-sanket-b-shinde/" target="_blank" rel="noopener noreferrer"
+              class="social-link" id="linkedinLink">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer" class="social-link"
+              id="githubLink">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-tag reveal">Technical Arsenal</div>
+      <h2 class="section-title text-center reveal">Skills &amp; Technologies</h2>
+      <p class="section-sub reveal">A curated toolkit built through academic projects, internships, and self-driven
+        exploration.</p>
+
+      <div class="skills-grid">
+        <!-- Languages -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">⟨/⟩</div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">NoSQL</span>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">⚙</div>
+            <h3>Frameworks</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag highlight">Spring Boot</span>
+            <span class="skill-tag highlight">Spring</span>
+            <span class="skill-tag highlight">Maven</span>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🛠</div>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Unity</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Eclipse</span>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">★</div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Teamwork</span>
+            <span class="skill-tag">Leadership</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Time Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-tag reveal">Work</div>
+      <h2 class="section-title text-center reveal">Featured Projects</h2>
+      <p class="section-sub reveal">Projects that push boundaries — from AI to IoT to the Metaverse.</p>
+
+      <div class="projects-grid">
+
+        <!-- HireReady -->
+        <article class="project-card reveal" id="projectHireready">
+          <div class="project-card-top">
+            <div class="project-number">01</div>
+            <div class="project-tags">
+              <span class="ptag">Java</span>
+              <span class="ptag">Spring Boot</span>
+              <span class="ptag">AI</span>
+            </div>
+          </div>
+          <h3 class="project-title">AI Interview Tracker</h3>
+          <p class="project-subtitle">HireReady Platform</p>
+          <p class="project-desc">
+            Intelligent platform that auto-generates domain-specific interview questions and evaluates answers using AI
+            models. Supports role-based login and result analytics.
+          </p>
+          <div class="project-footer">
+            <span class="project-date">Jul 2025</span>
+            <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer" class="project-link"
+              id="projectHirereadyLink">
+              View Project
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                <polyline points="15,3 21,3 21,9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- AI Metaverse -->
+        <article class="project-card project-card-featured reveal" id="projectMetaverse">
+          <div class="project-card-top">
+            <div class="project-number">02</div>
+            <div class="project-tags">
+              <span class="ptag">Unity</span>
+              <span class="ptag">C#</span>
+              <span class="ptag">AI</span>
+              <span class="ptag">VR</span>
+            </div>
+          </div>
+          <h3 class="project-title">AI Assistant in Metaverse</h3>
+          <p class="project-subtitle">Published Patent · SVNIT Conference</p>
+          <p class="project-desc">
+            Unity-based multiplayer VR metaverse platform integrating AI-powered 3D virtual assistants with real-time
+            voice interaction, spatial tracking, and generative AI-driven responses. Led to a filed patent.
+          </p>
+          <div class="project-footer">
+            <span class="project-date">Nov 2024</span>
+            <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer" class="project-link"
+              id="projectMetaverseLink">
+              View Project
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                <polyline points="15,3 21,3 21,9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Banking -->
+        <article class="project-card reveal" id="projectBanking">
+          <div class="project-card-top">
+            <div class="project-number">03</div>
+            <div class="project-tags">
+              <span class="ptag">Core Java</span>
+              <span class="ptag">OOP</span>
+            </div>
+          </div>
+          <h3 class="project-title">Banking System</h3>
+          <p class="project-subtitle">Core Java Application</p>
+          <p class="project-desc">
+            Java-based banking application using OOP principles — inheritance, polymorphism, and collections. Features
+            user account handling, transaction processing, and beneficiary management.
+          </p>
+          <div class="project-footer">
+            <span class="project-date">Jan 2025</span>
+            <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer" class="project-link"
+              id="projectBankingLink">
+              View Project
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                <polyline points="15,3 21,3 21,9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- IoT -->
+        <article class="project-card reveal" id="projectIot">
+          <div class="project-card-top">
+            <div class="project-number">04</div>
+            <div class="project-tags">
+              <span class="ptag">IoT</span>
+              <span class="ptag">ESP8266</span>
+            </div>
+          </div>
+          <h3 class="project-title">Home Automation</h3>
+          <p class="project-subtitle">IoT Project</p>
+          <p class="project-desc">
+            Smart home system for controlling appliances remotely via the internet using Wi-Fi module (ESP8266) and
+            microcontroller integration for seamless IoT connectivity.
+          </p>
+          <div class="project-footer">
+            <span class="project-date">Feb 2022</span>
+            <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer" class="project-link"
+              id="projectIotLink">
+              View Project
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                <polyline points="15,3 21,3 21,9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-tag reveal">Career</div>
+      <h2 class="section-title text-center reveal">Experience</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Java Developer Intern</h3>
+                <p class="timeline-company">Extensile Pvt Ltd. — Hybrid</p>
+              </div>
+              <span class="timeline-date">Jan 2025</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Worked on backend development using <strong>Java</strong>, <strong>Spring Framework</strong>, and
+                <strong>SQL</strong>
+              </li>
+              <li>Collaborated with team to integrate and maintain scalable systems</li>
+              <li>Gained hands-on experience with real-world application development and secure coding practices</li>
+            </ul>
+            <div class="timeline-tech">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">Spring</span>
+              <span class="tech-pill">SQL</span>
+              <span class="tech-pill">Backend Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-tag reveal">Learning</div>
+      <h2 class="section-title text-center reveal">Education</h2>
+
+      <div class="edu-grid">
+        <div class="edu-card reveal" id="eduBtech">
+          <div class="edu-card-left">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-connector"></div>
+          </div>
+          <div class="edu-card-right">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">B.Tech in Computer Science &amp; Engineering</h3>
+                <p class="edu-uni">G.H. Raisoni University, Amravati</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-date">Nov 2022 – Jun 2025</span>
+                <span class="edu-grade grade-highlight">CGPA: 8.64</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card reveal" id="eduDiploma">
+          <div class="edu-card-left">
+            <div class="edu-icon">📐</div>
+          </div>
+          <div class="edu-card-right">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">Diploma in Computer Engineering</h3>
+                <p class="edu-uni">S.V.P.M I.T.E, Malegaon(BK)</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-date">Jun 2019 – Jul 2022</span>
+                <span class="edu-grade">77.49%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PATENTS ─── -->
+  <section class="section patents" id="patents">
+    <div class="container">
+      <div class="section-tag reveal">Recognition</div>
+      <h2 class="section-title text-center reveal">Patents &amp; Publications</h2>
+
+      <div class="patents-grid">
+        <div class="patent-card patent-primary reveal" id="patentCard">
+          <div class="patent-icon">📜</div>
+          <div class="patent-badge">Patent Filed</div>
+          <h3>A Method for Integrating AI-Powered Virtual Assistants in Multiplayer for the Metaverse</h3>
+          <div class="patent-meta">
+            <div class="patent-meta-item">
+              <span class="meta-label">Application No.</span>
+              <span class="meta-value">202421079242</span>
+            </div>
+            <div class="patent-meta-item">
+              <span class="meta-label">Status</span>
+              <span class="meta-value status-published">Published (RQ Filed)</span>
+            </div>
+            <div class="patent-meta-item">
+              <span class="meta-label">Date</span>
+              <span class="meta-value">18 Oct 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="patent-card reveal" id="conferenceCard">
+          <div class="patent-icon">🎤</div>
+          <div class="patent-badge conf-badge">Conference Paper</div>
+          <h3>Artificial Intelligence-Based Virtual Assistant in the Metaverse</h3>
+          <div class="patent-meta">
+            <div class="patent-meta-item">
+              <span class="meta-label">Event</span>
+              <span class="meta-value">5th International Conference on AEOTIT</span>
+            </div>
+            <div class="patent-meta-item">
+              <span class="meta-label">Venue</span>
+              <span class="meta-value">SVNIT Surat</span>
+            </div>
+            <div class="patent-meta-item">
+              <span class="meta-label">Date</span>
+              <span class="meta-value">November 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ACHIEVEMENTS ─── -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-tag reveal">Milestones</div>
+      <h2 class="section-title text-center reveal">Achievements &amp; Certifications</h2>
+
+      <div class="ach-grid">
+        <div class="ach-card reveal" id="achTechno">
+          <div class="ach-icon">🏆</div>
+          <h4>Third Prize</h4>
+          <p>Techno Vision Project Competition</p>
+        </div>
+        <div class="ach-card reveal" id="achMced">
+          <div class="ach-icon">📋</div>
+          <h4>MCED Training</h4>
+          <p>Maharashtra Centre for Entrepreneurship Development</p>
+        </div>
+        <div class="ach-card reveal" id="achAws">
+          <div class="ach-icon">☁️</div>
+          <h4>AWS Certified</h4>
+          <p>AWS Practitioner Certification</p>
+        </div>
+        <div class="ach-card reveal" id="achJava">
+          <div class="ach-icon">☕</div>
+          <h4>Java Course</h4>
+          <p>TNS India Foundation — Certified</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-tag reveal">Get In Touch</div>
+      <h2 class="section-title text-center reveal">Let's Build Something<br /><span class="accent">Amazing
+          Together</span></h2>
+      <p class="section-sub reveal">Whether it's a full-time role, internship, or a collaboration — I'm all ears.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item" id="contactEmail">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:sanketbalasoshinde@gmail.com" class="contact-value">sanketbalasoshinde@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactPhone">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919146393025" class="contact-value">+91-9146393025</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactLinkedin">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/-sanket-b-shinde/" target="_blank" rel="noopener noreferrer"
+                class="contact-value">linkedin.com/in/-sanket-b-shinde/</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactGithub">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer"
+                class="contact-value">github.com/sanketshinde2</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="inputName">Your Name</label>
+            <input type="text" id="inputName" name="name" placeholder="John Doe" required aria-required="true"
+              autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="inputEmail">Email Address</label>
+            <input type="email" id="inputEmail" name="email" placeholder="john@example.com" required
+              aria-required="true" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="inputSubject">Subject</label>
+            <input type="text" id="inputSubject" name="subject" placeholder="Job opportunity / Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="inputMessage">Message</label>
+            <textarea id="inputMessage" name="message" rows="5" placeholder="Tell me about the opportunity..." required
+              aria-required="true"></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submitFormBtn">
+            Send Message
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+          <p class="form-note" id="formNote" role="alert" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-brand">Sanket<span>.</span></p>
+        <p class="footer-copy">© 2025 Sanket Shinde. Crafted with passion &amp; precision.</p>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/in/-sanket-b-shinde/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn" id="footerLinkedin">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="https://github.com/sanketshinde2" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+            id="footerGithub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+            </svg>
+          </a>
+          <a href="mailto:sanketbalasoshinde@gmail.com" aria-label="Email" id="footerEmail">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
